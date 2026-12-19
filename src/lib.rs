@@ -1,18 +1,26 @@
 //! Silent's Gems for Horizon — the one `impl Hooks` at the crate root.
 //!
 //! Ported from Silent's Gems 5.2.0 (`SilentChaos512/SilentGems`, MIT), migrated from the retired
-//! `.hnmod` container to the flat SDK package (`api = "0.2"`). The package carries three slices:
-//! the 21 gems and their storage blocks, the 84 ores with their overworld/nether/end generation,
-//! and the 84 gem lamps. Everything except the lamps is content in `data/` and `assets/`; the
-//! lamp rule lives in [`runtime`] (the state table, tested by `cargo test` alone) and its game
-//! glue in [`support`] (one `BlockPart` and the tick write).
+//! `.hnmod` container to the flat SDK package (`api = "0.2"`). The package carries the gems and
+//! their storage blocks, the ores with their generation, the lamps, the glass, the building-block
+//! variants, the glowroses, the teleporters, the silver/chaos line, the foods, the sparkling bone
+//! meal and the pet summoners. Everything except the lamp state rule, the pot interaction, the
+//! bone meal's scatter and the summoners' spawn is content in `data/` and `assets/`; those rules
+//! live in [`runtime`] (tested by `cargo test` alone) with their game glue in [`support`].
 //!
 //! | Moment | Where | What it does |
 //! |---|---|---|
-//! | `register` | this module | attaches the lamp part to the 84 lamp blocks |
-//! | `neighbor_changed` | [`support::Lamp`] Part | queues a lamp whose neighbour changed |
+//! | `register` | this module | attaches the lamp part to the 84 lamp blocks, the pot part to the 21 glowrose items and the potted part to the 21 potted blocks, declares the `silentgems:teleporter` block entity type over the 42 teleporters and the anchor, attaches their part and the linker's, the bone meal part and the two summoner parts |
+//! | `neighbor_changed` | [`support::Lamp`] / [`support::TeleporterPart`] Part | queues a lamp or redstone teleporter whose neighbour changed |
 //! | `block_changed` | this module | queues a lamp that was placed or written |
-//! | `level_tick_post` | this module | writes each queued lamp's state for the signal it reads |
+//! | `level_tick_post` | this module | writes each queued lamp's state for the signal it reads, and sweeps a redstone teleporter on a signal edge |
+//! | `use_without_item` | [`support::TeleporterPart`] Part | an empty-hand click teleports the player to the linked destination |
+//! | `state_for_placement` | [`support::TeleporterPart`] Part | a placed teleporter faces the placer |
+//! | `use_item_on` | [`support::TeleporterPart`] Part | the linker stores one teleporter and links both ends |
+//! | `on_item_use_first` | [`support::GlowrosePotItem`] Part | a glowrose on an empty flower pot fills it |
+//! | `use_without_item` | [`support::PottedGlowrose`] Part | an empty hand empties the pot again |
+//! | `use_on` | [`support::SparklingBoneMeal`] Part | the sparkling bone meal scatters glowroses on grass and consumes one |
+//! | `use_on` | [`support::PetSummoner`] Part | a summoner spawns its tamed cat or wolf, owned by the player, and takes one unless creative |
 
 pub mod runtime;
 pub mod support;

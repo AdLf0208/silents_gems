@@ -354,7 +354,7 @@ def main() -> None:
                 if isinstance(state, dict) and "Name" in state:
                     target["state"] = state["Name"]
             write(
-                data / f"silentgems/worldgen/configured_feature/{dimension}/{stem}.json",
+                data / f"silentgems/worldgen/feature/{dimension}/{stem}.json",
                 spec,
             )
             write(

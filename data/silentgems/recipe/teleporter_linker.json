@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "silentgems:chaos_essence",
+    "/": "#c:rods/silver"
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "id": "silentgems:teleporter_linker",
+    "count": 1
+  }
+}

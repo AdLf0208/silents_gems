@@ -12,7 +12,9 @@
     "silentgems:overworld/alexandrite_ore",
     "silentgems:overworld/garnet_ore",
     "silentgems:overworld/aquamarine_ore",
-    "silentgems:overworld/opal_ore"
+    "silentgems:overworld/opal_ore",
+    "silentgems:overworld/silver_ore",
+    "silentgems:overworld/chaos_ore"
   ],
   "step": "underground_ores"
 }

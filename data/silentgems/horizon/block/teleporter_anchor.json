@@ -1,0 +1,29 @@
+{
+  "template": "minecraft:beacon",
+  "properties": {
+    "hardness": 5.0,
+    "explosion_resistance": 3.0,
+    "requires_tool": true,
+    "sounds": "minecraft:stone",
+    "light": 0
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    },
+    "triggered": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "facing": "north",
+    "triggered": "false"
+  },
+  "item": true
+}

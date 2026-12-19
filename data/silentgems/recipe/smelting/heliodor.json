@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": "#silentgems:ores/heliodor",
+  "result": {
+    "id": "silentgems:heliodor",
+    "count": 1
+  }
+}

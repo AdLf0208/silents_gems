@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "ingredient": "#silentgems:ores/citrine",
+  "result": {
+    "id": "silentgems:citrine",
+    "count": 1
+  }
+}

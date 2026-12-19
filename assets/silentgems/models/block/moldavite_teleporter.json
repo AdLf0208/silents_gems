@@ -1,0 +1,36 @@
+{
+  "parent": "silentgems:block/cube_overlay",
+  "textures": {
+    "down": "silentgems:block/moldavite_block",
+    "up": "silentgems:block/moldavite_block",
+    "north": "silentgems:block/moldavite_block",
+    "south": "silentgems:block/moldavite_block",
+    "east": "silentgems:block/moldavite_block",
+    "west": "silentgems:block/moldavite_block",
+    "down_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "up_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "north_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "south_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "east_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "west_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "particle": "silentgems:block/moldavite_block"
+  }
+}

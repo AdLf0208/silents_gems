@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "silentgems:tanzanite_teleporter",
+    "#c:dusts/redstone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgems:tanzanite_redstone_teleporter"
+  }
+}

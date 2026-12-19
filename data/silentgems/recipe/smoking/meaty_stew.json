@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.45,
+  "ingredient": "silentgems:uncooked_meaty_stew",
+  "result": {
+    "id": "silentgems:meaty_stew",
+    "count": 1
+  },
+  "cookingtime": 100
+}

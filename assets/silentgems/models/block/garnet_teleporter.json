@@ -1,0 +1,36 @@
+{
+  "parent": "silentgems:block/cube_overlay",
+  "textures": {
+    "down": "silentgems:block/garnet_block",
+    "up": "silentgems:block/garnet_block",
+    "north": "silentgems:block/garnet_block",
+    "south": "silentgems:block/garnet_block",
+    "east": "silentgems:block/garnet_block",
+    "west": "silentgems:block/garnet_block",
+    "down_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "up_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "north_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "south_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "east_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "west_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "particle": "silentgems:block/garnet_block"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "f": "#silentgems:stew_fish",
+    "g": "#silentgems:gems",
+    "|": "#c:strings"
+  },
+  "pattern": [
+    "|f|",
+    "|g|",
+    "|f|"
+  ],
+  "result": {
+    "id": "silentgems:summon_kitty"
+  }
+}

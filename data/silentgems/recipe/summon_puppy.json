@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "#c:leathers",
+    "g": "#silentgems:gems",
+    "m": "#silentgems:stew_fish"
+  },
+  "pattern": [
+    " m ",
+    "#g#",
+    " m "
+  ],
+  "result": {
+    "id": "silentgems:summon_puppy"
+  }
+}

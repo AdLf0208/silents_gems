@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.45,
+  "ingredient": "silentgems:uncooked_fishy_stew",
+  "result": {
+    "id": "silentgems:fishy_stew",
+    "count": 1
+  },
+  "cookingtime": 200
+}

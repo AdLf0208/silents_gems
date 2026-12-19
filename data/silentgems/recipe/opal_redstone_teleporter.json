@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "silentgems:opal_teleporter",
+    "#c:dusts/redstone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgems:opal_redstone_teleporter"
+  }
+}
