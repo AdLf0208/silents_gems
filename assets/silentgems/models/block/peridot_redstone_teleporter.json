@@ -1,0 +1,36 @@
+{
+  "parent": "silentgems:block/cube_overlay",
+  "textures": {
+    "down": "silentgems:block/peridot_block",
+    "up": "silentgems:block/peridot_block",
+    "north": "silentgems:block/peridot_block",
+    "south": "silentgems:block/peridot_block",
+    "east": "silentgems:block/peridot_block",
+    "west": "silentgems:block/peridot_block",
+    "down_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/redstone_teleporter_frame"
+    },
+    "up_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/redstone_teleporter_frame"
+    },
+    "north_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "south_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "east_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "west_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "particle": "silentgems:block/peridot_block"
+  }
+}

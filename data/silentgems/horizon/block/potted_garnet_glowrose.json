@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:flower_pot",
+  "properties": {
+    "hardness": 0.0,
+    "requires_tool": false,
+    "light": 15
+  },
+  "item": false,
+  "block_item": "silentgems:garnet_glowrose"
+}

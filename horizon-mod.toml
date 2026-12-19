@@ -1,6 +1,6 @@
 id = "silentgems"
 name = "Silent's Gems"
-version = "5.2.1"
+version = "5.2.11"
 description = """Silent's Gems for Horizon: the 21 gem items, the 21 storage blocks, the 84 ore blocks
 with their overworld, nether and end generation, and the 84 redstone lamps (21 gems x off/on and
 inverted off/on) that light while powered. Content and behaviour are one flat package."""
@@ -15,5 +15,5 @@ license = "MIT"
 
 [native]
 game = "26.3"
-horizon = "0a875da91dbb0fdcb7ba8c42c11341aa229af51a"
+horizon = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

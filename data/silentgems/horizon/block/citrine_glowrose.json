@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:poppy",
+  "properties": {
+    "hardness": 0.0,
+    "requires_tool": false,
+    "light": 10
+  },
+  "item": true
+}

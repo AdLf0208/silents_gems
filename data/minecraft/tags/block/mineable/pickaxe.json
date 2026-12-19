@@ -104,6 +104,13 @@
     "silentgems:pearl_ore",
     "silentgems:deepslate_pearl_ore",
     "silentgems:nether_pearl_ore",
-    "silentgems:end_pearl_ore"
+    "silentgems:end_pearl_ore",
+    "silentgems:silver_ore",
+    "silentgems:deepslate_silver_ore",
+    "silentgems:chaos_ore",
+    "silentgems:deepslate_chaos_ore",
+    "silentgems:silver_block",
+    "silentgems:chaos_essence_block",
+    "silentgems:teleporter_anchor"
   ]
 }

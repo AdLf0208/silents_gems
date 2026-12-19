@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "silentgems:kyanite_teleporter",
+    "#c:dusts/redstone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgems:kyanite_redstone_teleporter"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "c": "silentgems:chaos_essence_block",
+    "e": "#c:ender_pearls",
+    "g": "#c:gems/moldavite",
+    "i": "#c:ingots/gold"
+  },
+  "pattern": [
+    "igi",
+    "gcg",
+    " e "
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentgems:moldavite_teleporter"
+  }
+}

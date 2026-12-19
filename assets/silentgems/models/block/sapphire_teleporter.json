@@ -1,0 +1,36 @@
+{
+  "parent": "silentgems:block/cube_overlay",
+  "textures": {
+    "down": "silentgems:block/sapphire_block",
+    "up": "silentgems:block/sapphire_block",
+    "north": "silentgems:block/sapphire_block",
+    "south": "silentgems:block/sapphire_block",
+    "east": "silentgems:block/sapphire_block",
+    "west": "silentgems:block/sapphire_block",
+    "down_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "up_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "north_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "south_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "east_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "west_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "particle": "silentgems:block/sapphire_block"
+  }
+}

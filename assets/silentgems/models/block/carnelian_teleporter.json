@@ -1,0 +1,36 @@
+{
+  "parent": "silentgems:block/cube_overlay",
+  "textures": {
+    "down": "silentgems:block/carnelian_block",
+    "up": "silentgems:block/carnelian_block",
+    "north": "silentgems:block/carnelian_block",
+    "south": "silentgems:block/carnelian_block",
+    "east": "silentgems:block/carnelian_block",
+    "west": "silentgems:block/carnelian_block",
+    "down_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "up_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame"
+    },
+    "north_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "south_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "east_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "west_overlay": {
+      "force_translucent": true,
+      "sprite": "silentgems:block/teleporter_frame_side"
+    },
+    "particle": "silentgems:block/carnelian_block"
+  }
+}
